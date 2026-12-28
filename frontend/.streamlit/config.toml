@@ -1,0 +1,23 @@
+# No fixed theme: Streamlit follows the device (light by default, dark when the device is dark).
+[theme.light]
+primaryColor = "#2f5fd0"
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+
+[theme.dark]
+primaryColor = "#4f7df0"
+backgroundColor = "#0b1220"
+secondaryBackgroundColor = "#111a2e"
+textColor = "#e6ebf5"
+
+[server]
+headless = true
+enableXsrfProtection = true
+maxUploadSize = 25
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
