@@ -103,6 +103,7 @@ Runs `evaluations/dataset/questions.json` (available, unavailable, multi-documen
 ## Screenshots
 <img width="959" height="434" alt="Screenshot 2026-12-29 004145" src="https://github.com/user-attachments/assets/b4b2af4c-ad35-4d90-873b-1a4ad9b35470" />
 
+<img width="734" height="428" alt="Screenshot 2026-12-29 004353" src="https://github.com/user-attachments/assets/2be9451b-b698-45d8-85a2-db5045967b31" />
 
 
 #
